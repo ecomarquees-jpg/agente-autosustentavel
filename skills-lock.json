@@ -1,0 +1,229 @@
+{
+  "version": 2,
+  "skills": {
+    "audio-driven-motion": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/audio-driven-motion/SKILL.md",
+      "computedHash": "7d65f45a84eb12ce1e30532f34433b1587faa5027f625d84f2dd42f707f01e48"
+    },
+    "background-matte": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/background-matte/SKILL.md",
+      "computedHash": "6275933eef8d0189492de28ffe6e2ab943a061224bf5eba39df1db26bb741def"
+    },
+    "camera-control": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/camera-control/SKILL.md",
+      "computedHash": "feea6bb4f1752ec62af16d496f4ffd364ea5d0b67129e446f41b591c9b24f7ee"
+    },
+    "camera-lens-lut": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/camera-lens-lut/SKILL.md",
+      "computedHash": "95fc1ae9d0862fc72ea9451c75856b786fe09058fbb5ad8c7d44b40eed40df44"
+    },
+    "character-swap-h3": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/character-swap-h3/SKILL.md",
+      "computedHash": "1909c95064e2455174091ae5c7d82b799243757e0edb08caa7b8f79b1b768284"
+    },
+    "comfyui-connect": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/comfyui-connect/SKILL.md",
+      "computedHash": "bce87f8ae20282e7ffccbc2666021a936b70b48d8f8e4d728266b409416a81bb"
+    },
+    "comfyui-preflight": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/comfyui-preflight/SKILL.md",
+      "computedHash": "cc2d80714a7ec4b97a34ba15fd8d56ba3039caa1625662aae30b5823ad78d3ee"
+    },
+    "continuity-check": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/continuity-check/SKILL.md",
+      "computedHash": "5bc5f617f8eb9b3a06cfd780929c0eed29a31ce8a7d4ec239a842ad4a82b521b"
+    },
+    "control-to-video": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/control-to-video/SKILL.md",
+      "computedHash": "275805addb365ba035fc115478e507dd891a8636293128da1d7db2035f788e48"
+    },
+    "film-assembly": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/film-assembly/SKILL.md",
+      "computedHash": "490a3f265049eb3d253ceb68fbdaca564c35ade383bed52542a2ab44e5b6f650"
+    },
+    "flux3-klein-stills": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/flux3-klein-stills/SKILL.md",
+      "computedHash": "7d81d5394c5460e51356b85670d4e5114478bf08fffffad3488d336a5815fddf"
+    },
+    "frame-interpolation": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/frame-interpolation/SKILL.md",
+      "computedHash": "37c7d3a41113538c77f9cdfa6a68299fd42d470150dfc01f8bb9a41285b037f0"
+    },
+    "google-colab-runner": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/google-colab-runner/SKILL.md",
+      "computedHash": "dcbcea3947878d344012ac5c41b00edea9536277dac0e6d79f3aa9c57c41e97f"
+    },
+    "image-edit": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/image-edit/SKILL.md",
+      "computedHash": "ccd7f06a35632f10e4e0cb977e211c396adb44a6c41e9849da52048a9f5243bc"
+    },
+    "image-to-3d": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/image-to-3d/SKILL.md",
+      "computedHash": "342eea969298d5511ac36e930dc975ad94c968d97e7f08f3fa7b9e84ca5b99a5"
+    },
+    "lip-sync": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/lip-sync/SKILL.md",
+      "computedHash": "b9fe6b3477f683bd7047592a89eca5394ac209307d6cf5d06b3494de82087aa7"
+    },
+    "lora-training": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/lora-training/SKILL.md",
+      "computedHash": "804f1b83ec5e740c4004ab6d99b9de85960291ba4908f2244e76fc1d65724362"
+    },
+    "ltx25-image-to-video": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/ltx25-image-to-video/SKILL.md",
+      "computedHash": "72c9ba208c9ec7686ec7552c47a12b8ed9949a0528d746a2ae2325b31b5f0e85"
+    },
+    "music-sfx": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/music-sfx/SKILL.md",
+      "computedHash": "aaa12322d7c370d49ee45064e2feee0f7c6c78ab6d8334020ef273ff68706b14"
+    },
+    "one-take-vfx": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/one-take-vfx/SKILL.md",
+      "computedHash": "ce9e3f3fbbc3591f23370a2b13f132c28b4920aa8ce2b0bbdc706453178eb0ec"
+    },
+    "previs-control-passes": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/previs-control-passes/SKILL.md",
+      "computedHash": "8c9121ae384cc8b8cc4444959821d6fb111ada4332106d2904fc7cb517e8d56c"
+    },
+    "reframe-aspect": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/reframe-aspect/SKILL.md",
+      "computedHash": "ba3b4ec7b949a31ef589df280848a8303183e2c6395b3cb0cf4821532c70ea8a"
+    },
+    "restyle": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/restyle/SKILL.md",
+      "computedHash": "2cac33357535b81220b90b9afe61f8d7637811741650b19dd20efe87282f017f"
+    },
+    "shot-planning": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/shot-planning/SKILL.md",
+      "computedHash": "e437f683a3df0d2505618f2f058771091e3ee20117d4e819aaf2fda1b09120a3"
+    },
+    "shot-transitions": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/shot-transitions/SKILL.md",
+      "computedHash": "ed309bccc073777dcee31a428a5f024c2fc73c7bbcb23d935bf1ded568b6f48b"
+    },
+    "still-qa": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/still-qa/SKILL.md",
+      "computedHash": "b7649a6d27519f62756f70448d7810c8352dfdab47441c88b74dcea7ea464b9d"
+    },
+    "story-bible": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/story-bible/SKILL.md",
+      "computedHash": "54e7da532737da8ded990dca0f71c9dd61b0966a43dba0c219f0d95b2606213d"
+    },
+    "subtitles-captions": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/subtitles-captions/SKILL.md",
+      "computedHash": "c523b8cd77bd7a4545b99b86bf3a8ee08ef0712c8f56aedc4bc0caa3a5ce22ea"
+    },
+    "video-director": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/video-director/SKILL.md",
+      "computedHash": "43842410ee9adbd23f087dcd69d06dfe413a7e6b7db43163c35a190b479bd59a"
+    },
+    "video-inpaint-remove": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/video-inpaint-remove/SKILL.md",
+      "computedHash": "f582f3141482a7397dabb8e3e35d3c04cbb0560ad2fd829e0751e27ec4ed8f12"
+    },
+    "video-upscale": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/video-upscale/SKILL.md",
+      "computedHash": "83e271d47b3622bd5988228d286ab1dc668ed2c74a8c37ebe708734e95693e66"
+    },
+    "voiceover": {
+      "source": "mojomast/open-higgsfield-skills",
+      "commit": "5a1a2d492540d349a2d84d413e4b71f88aa94519",
+      "sourceType": "github",
+      "skillPath": "skills/voiceover/SKILL.md",
+      "computedHash": "5aef1db909ff315a63dd1bbd75644745c385aa03d8d6a58f1ac075c936fab1d1"
+    }
+  }
+}
